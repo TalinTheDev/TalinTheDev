@@ -12,7 +12,7 @@ usually working with:<br/>
 C ／ C++ ／ Rust ／ Zig ／ JavaScript ／ Linux
 
 contact me at:<br/>
-[website](http://talinsharma.is-a.dev) · [linkedin](https://www.linkedin.com/in/talin-sharma-970509420/) · [email](mailto:talinsharma.dev@gmail.com) · [github](https://github.com/TalinTheDev)
+[website](http://talinsharma.dev) · [linkedin](https://www.linkedin.com/in/talin-sharma-970509420/) · [email](mailto:talinsharma.dev@gmail.com) · [github](https://github.com/TalinTheDev)
 
 <hr/>
 <div align="right">
